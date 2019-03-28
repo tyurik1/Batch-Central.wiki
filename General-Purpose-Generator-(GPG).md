@@ -17,5 +17,5 @@ REM START COPY HERE
 set %OUTPUT%=C:\Users\%USERNAME%\Desktop\
 set %FILE_NAME%=GENERATED
 set Generate=echo Test > %OUTPUT%%FILE_NAME%.txt
-Generate
+%Generate%
 exit
